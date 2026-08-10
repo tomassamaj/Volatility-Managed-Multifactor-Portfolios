@@ -9,7 +9,7 @@ shorting costs.
 ## Repository structure
 
 ```
-VMP.R                R code for the full empirical analysis (Parts 1, 1b, 3, 4).
+VMP.R                R code for the full empirical analysis (Parts 1, 2, 3, 4).
 nber_data_raw.RData  NBER recession indicator used in the Part 1 figures.
 README.md            This file.
 ```
