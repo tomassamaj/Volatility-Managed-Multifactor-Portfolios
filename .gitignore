@@ -1,0 +1,9 @@
+# WRDS-licensed / derived data (regenerate from the jkp-data fork)
+*.parquet
+/data/
+
+# R outputs and session files
+/outputs/
+.Rhistory
+.RData
+.Rproj.user/
